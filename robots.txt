@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sujanchandray.github.io/TigerAUDIOi-site/sitemap.xml

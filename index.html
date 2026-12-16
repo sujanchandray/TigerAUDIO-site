@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TigerAUDIOi — Record system audio &amp; live transcripts for Windows</title>
+  <meta name="description" content="TigerAUDIOi records what Windows is playing (not your mic), optional offline live speech-to-text with auto language detection, and save notes as TXT, Word, or PDF." />
+  <link rel="canonical" href="https://sujanchandray.github.io/TigerAUDIOi-site/" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="TigerAUDIOi for Windows" />
+  <meta property="og:description" content="Capture system audio lectures, optional live transcripts, export TXT/Word/PDF — offline-friendly." />
+  <meta property="og:url" content="https://sujanchandray.github.io/TigerAUDIOi-site/" />
+  <meta property="og:image" content="https://sujanchandray.github.io/TigerAUDIOi-site/assets/tigeraudioi-logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/tigeraudioi-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TigerAUDIOi",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "MultimediaApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Records Windows system audio with optional offline live speech-to-text and transcript export.",
+    "url": "https://sujanchandray.github.io/TigerAUDIOi-site/",
+    "downloadUrl": "https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest"
+  }
+  </script>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="assets/tigeraudioi-logo.png" width="40" height="40" alt="" />
+      <span>TigerAUDIOi</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a class="nav-cta" id="nav-download" href="https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-mark" src="assets/tigeraudioi-logo.png" width="96" height="96" alt="TigerAUDIOi logo" />
+      <h1>TigerAUDIOi</h1>
+      <p class="lede">Record what Windows is playing — lectures, browsers, apps — then optionally turn speech into editable notes.</p>
+      <div class="cta-row">
+        <a class="btn primary" id="btn-setup" href="https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest">Download for Windows</a>
+        <a class="btn ghost" id="btn-portable" href="https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest">Portable ZIP</a>
+      </div>
+      <p class="fine">Windows 10/11 · Free installer · No microphone required for capture</p>
+    </section>
+
+    <section id="features" class="features">
+      <article>
+        <h2>System audio</h2>
+        <p>WASAPI loopback captures speaker/headphone playback cleanly — not room noise from a mic.</p>
+      </article>
+      <article>
+        <h2>Live transcription</h2>
+        <p>Optional near-real-time notes with automatic language detection. Runs locally after a one-time model download.</p>
+      </article>
+      <article>
+        <h2>Export your way</h2>
+        <p>Save transcripts as TXT, Word (.docx), or PDF — edit first, then export when you choose.</p>
+      </article>
+    </section>
+
+    <section id="privacy" class="privacy">
+      <h2>Built for student PCs</h2>
+      <p>Audio recording works without cloud APIs. Live speech-to-text is optional, offline after setup, and never blocks your MP3 if recognition fails.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© TigerAUDIOi · <a href="https://github.com/sujanchandray/TigerAUDIOi-site/releases">Releases</a></p>
+  </footer>
+
+  <script>
+    // Prefer direct asset links when the latest release API is reachable.
+    (async function () {
+      try {
+        const res = await fetch("https://api.github.com/repos/sujanchandray/TigerAUDIOi-site/releases/latest");
+        if (!res.ok) return;
+        const data = await res.json();
+        const assets = data.assets || [];
+        const setup = assets.find(a => /Setup\.exe$/i.test(a.name));
+        const zip = assets.find(a => /\.zip$/i.test(a.name));
+        if (setup) {
+          document.getElementById("btn-setup").href = setup.browser_download_url;
+          document.getElementById("nav-download").href = setup.browser_download_url;
+        }
+        if (zip) document.getElementById("btn-portable").href = zip.browser_download_url;
+      } catch (_) { /* keep latest release page fallback */ }
+    })();
+  </script>
+</body>
+</html>
