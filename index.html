@@ -84,12 +84,42 @@
     </section>
   </main>
 
+  <section class="cta-band" id="community">
+    <div class="cta-inner">
+      <div class="cta-copy">
+        <h2>Help shape TigerAUDIOi</h2>
+        <p>Join the Community with your name and email, then finish your suggestion, compliment, or review.</p>
+      </div>
+      <form class="cta-form" id="cta-form" novalidate>
+        <div class="cta-row-fields" id="cta-step-1">
+          <label class="sr-only" for="cta-name">First name</label>
+          <input id="cta-name" name="name" type="text" placeholder="First name" autocomplete="given-name" required />
+          <label class="sr-only" for="cta-email">Email</label>
+          <input id="cta-email" name="email" type="email" placeholder="Email" autocomplete="email" required />
+        </div>
+        <div class="cta-message-wrap" id="cta-step-2" hidden>
+          <label class="sr-only" for="cta-message">Your message</label>
+          <textarea id="cta-message" name="message" rows="4" placeholder="Your suggestion, compliment, or review"></textarea>
+        </div>
+        <button class="btn cta-submit" type="submit">Continue</button>
+        <p class="cta-status" id="cta-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="cta-legal">By continuing you agree to the <a href="privacy.html">privacy policy</a>.</p>
+      <div class="social-connect" aria-label="Share TigerAUDIOi">
+        <p class="social-connect-label">Share on</p>
+        <div class="social-connect-row">
+          <a class="social-chip" data-share="linkedin" href="#">LinkedIn</a>
+          <a class="social-chip" data-share="facebook" href="#">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <footer>
-    <p>© TigerAUDIOi · <a href="https://github.com/sujanchandray/TigerAUDIO-site/releases">Releases</a></p>
+    <p>© 2026 Sujan Chandra Ray. All rights reserved.</p>
   </footer>
 
   <script>
-    // Prefer direct asset links when the latest release API is reachable.
     (async function () {
       try {
         const res = await fetch("https://api.github.com/repos/sujanchandray/TigerAUDIO-site/releases/latest");
@@ -106,5 +136,7 @@
       } catch (_) { /* keep latest release page fallback */ }
     })();
   </script>
+  <script src="community.js" defer></script>
 </body>
 </html>
+
