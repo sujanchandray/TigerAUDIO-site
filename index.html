@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TigerAUDIOi — Record system audio &amp; live transcripts for Windows</title>
   <meta name="description" content="TigerAUDIOi records what Windows is playing (not your mic), optional offline live speech-to-text with auto language detection, and save notes as TXT, Word, or PDF." />
-  <link rel="canonical" href="https://sujanchandray.github.io/TigerAUDIOi-site/" />
+  <link rel="canonical" href="https://sujanchandray.github.io/TigerAUDIO-site/" />
   <meta name="robots" content="index,follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="TigerAUDIOi for Windows" />
   <meta property="og:description" content="Capture system audio lectures, optional live transcripts, export TXT/Word/PDF — offline-friendly." />
-  <meta property="og:url" content="https://sujanchandray.github.io/TigerAUDIOi-site/" />
-  <meta property="og:image" content="https://sujanchandray.github.io/TigerAUDIOi-site/assets/tigeraudioi-logo.png" />
+  <meta property="og:url" content="https://sujanchandray.github.io/TigerAUDIO-site/" />
+  <meta property="og:image" content="https://sujanchandray.github.io/TigerAUDIO-site/assets/tigeraudioi-logo.png" />
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href="assets/favicon.ico" />
   <link rel="apple-touch-icon" href="assets/tigeraudioi-logo.png" />
@@ -32,8 +32,8 @@
       "priceCurrency": "USD"
     },
     "description": "Records Windows system audio with optional offline live speech-to-text and transcript export.",
-    "url": "https://sujanchandray.github.io/TigerAUDIOi-site/",
-    "downloadUrl": "https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest"
+    "url": "https://sujanchandray.github.io/TigerAUDIO-site/",
+    "downloadUrl": "https://github.com/sujanchandray/TigerAUDIO-site/releases/latest"
   }
   </script>
 </head>
@@ -47,7 +47,7 @@
     <nav>
       <a href="#features">Features</a>
       <a href="#privacy">Privacy</a>
-      <a class="nav-cta" id="nav-download" href="https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest">Download</a>
+      <a class="nav-cta" id="nav-download" href="https://github.com/sujanchandray/TigerAUDIO-site/releases/latest">Download</a>
     </nav>
   </header>
 
@@ -57,8 +57,8 @@
       <h1>TigerAUDIOi</h1>
       <p class="lede">Record what Windows is playing — lectures, browsers, apps — then optionally turn speech into editable notes.</p>
       <div class="cta-row">
-        <a class="btn primary" id="btn-setup" href="https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest">Download for Windows</a>
-        <a class="btn ghost" id="btn-portable" href="https://github.com/sujanchandray/TigerAUDIOi-site/releases/latest">Portable ZIP</a>
+        <a class="btn primary" id="btn-setup" href="https://github.com/sujanchandray/TigerAUDIO-site/releases/latest">Download for Windows</a>
+        <a class="btn ghost" id="btn-portable" href="https://github.com/sujanchandray/TigerAUDIO-site/releases/latest">Portable ZIP</a>
       </div>
       <p class="fine">Windows 10/11 · Free installer · No microphone required for capture</p>
     </section>
@@ -85,14 +85,14 @@
   </main>
 
   <footer>
-    <p>© TigerAUDIOi · <a href="https://github.com/sujanchandray/TigerAUDIOi-site/releases">Releases</a></p>
+    <p>© TigerAUDIOi · <a href="https://github.com/sujanchandray/TigerAUDIO-site/releases">Releases</a></p>
   </footer>
 
   <script>
     // Prefer direct asset links when the latest release API is reachable.
     (async function () {
       try {
-        const res = await fetch("https://api.github.com/repos/sujanchandray/TigerAUDIOi-site/releases/latest");
+        const res = await fetch("https://api.github.com/repos/sujanchandray/TigerAUDIO-site/releases/latest");
         if (!res.ok) return;
         const data = await res.json();
         const assets = data.assets || [];
