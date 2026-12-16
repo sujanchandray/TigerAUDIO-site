@@ -137,6 +137,10 @@ main { max-width: 980px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
   font-size: 0.9rem;
 }
 
+.fine strong { color: var(--ink); font-weight: 600; }
+
+.download-hero .fine { max-width: 34rem; margin-left: auto; margin-right: auto; }
+
 .features {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
